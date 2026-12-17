@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>SIIU - 市场营销笔记</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body>
+<script>
+    // 立即恢复，无闪烁
+    if (localStorage.getItem('sidebarCollapsed') === '1') {
+        document.body.classList.add('sidebar-collapsed');
+    }
+</script>
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <button class="toggle-btn" onclick="toggleSidebar()">
+            <img src="menu.svg" alt="菜单">
+        </button>
+        <span class="logo-text" onclick="toggleSidebar()">SIIU</span>
+        <span class="system-time" id="systemTime"></span>
+    </div>
+
+    <nav class="sidebar-nav">
+        <ul>
+            <li><a href="index.html"><img src="home.svg" class="nav-icon" alt=""><span class="nav-text">首页</span></a></li>
+            <li><a href="1市场营销导论.html"><img src="book.svg" class="nav-icon" alt=""><span class="nav-text">市场营销导论</span></a></li>
+            <li class="active"><a href="2市场营销环境.html"><img src="env.svg" class="nav-icon" alt=""><span class="nav-text">市场营销环境</span></a></li>
+            <li><a href="3消费者行为分析.html"><img src="consumer.svg" class="nav-icon" alt=""><span class="nav-text">消费者行为分析</span></a></li>
+            <li><a href="4竞争性市场营销战略.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">竞争战略</span></a></li>
+            <li><a href="5市场调查与预测.html"><img src="chart.svg" class="nav-icon" alt=""><span class="nav-text">市场调查与预测</span></a></li>
+            <li><a href="6目标市场营销战略.html"><img src="target.svg" class="nav-icon" alt=""><span class="nav-text">目标市场营销战略</span></a></li>
+            <li><a href="7产品策略.html"><img src="box.svg" class="nav-icon" alt=""><span class="nav-text">产品策略</span></a></li>
+            <li><a href="8定价策略.html"><img src="price.svg" class="nav-icon" alt=""><span class="nav-text">定价策略</span></a></li>
+            <li><a href="9分销渠道策略.html"><img src="truck.svg" class="nav-icon" alt=""><span class="nav-text">分销渠道策略</span></a></li>
+            <li><a href="10促销策略.html"><img src="promo.svg" class="nav-icon" alt=""><span class="nav-text">促销策略</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>&copy; 2026</p>
+        <p>致谢DREAM提供笔记</p>
+    </div>
+</aside>
+
+<button class="expand-btn" id="expandBtn" onclick="toggleSidebar()">
+    <img src="menu.svg" alt="展开">
+</button>
+
+<main class="main-content" id="mainContent">
+    <h1>市场营销笔记</h1>
+    <hr>
+
+    <div class="toc-section">
+        <h2>一、市场营销导论</h2>
+        <div class="toc-list">
+            <a href="1市场营销导论.html" class="toc-item">
+                <span class="toc-num">1</span>
+                <span class="toc-text">市场营销学概述</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="1市场营销导论.html" class="toc-item">
+                <span class="toc-num">2</span>
+                <span class="toc-text">市场营销过程</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="1市场营销导论.html" class="toc-item">
+                <span class="toc-num">3</span>
+                <span class="toc-text">市场营销哲学的演进</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="1市场营销导论.html" class="toc-item">
+                <span class="toc-num">1</span>
+                <span class="toc-text">市场营销</span>
+                <span class="toc-arrow">→</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>二、市场营销环境</h2>
+        <div class="toc-list">
+            <a href="2市场营销环境.html" class="toc-item">
+                <span class="toc-num">1</span>
+                <span class="toc-text">市场营销环境分析的内容与作用</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="2市场营销环境.html" class="toc-item">
+                <span class="toc-num">2</span>
+                <span class="toc-text">宏观营销环境</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="2市场营销环境.html" class="toc-item">
+                <span class="toc-num">3</span>
+                <span class="toc-text">微观营销环境</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="2市场营销环境.html" class="toc-item">
+                <span class="toc-num">4</span>
+                <span class="toc-text">市场营销环境分析与营销对象</span>
+                <span class="toc-arrow">→</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>三、消费者行为分析</h2>
+        <div class="toc-list">
+            <a href="3消费者行为分析.html" class="toc-item">
+                <span class="toc-num">1</span>
+                <span class="toc-text">消费者市场购买行为与分析</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="3消费者行为分析.html" class="toc-item">
+                <span class="toc-num">2</span>
+                <span class="toc-text">网络消费着分析</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="3消费者行为分析.html" class="toc-item">
+                <span class="toc-num">1</span>
+                <span class="toc-text">消费者市场购买行为与分析</span>
+                <span class="toc-arrow">→</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>四、竞争者市场营销战略</h2>
+        <div class="toc-list">
+            <a href="4竞争性市场营销战略.html" class="toc-item">
+                <span class="toc-num">1</span>
+                <span class="toc-text">竞争者分析</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="4竞争性市场营销战略.html" class="toc-item">
+                <span class="toc-num">2</span>
+                <span class="toc-text">企业竞争战略</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="4竞争性市场营销战略.html" class="toc-item">
+                <span class="toc-num">3</span>
+                <span class="toc-text">平衡顾客导向和竞争导向</span>
+                <span class="toc-arrow">→</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>五、市场调查与预测</h2>
+        <div class="toc-list">
+            <a href="5市场调查与预测.html" class="toc-item">
+                <span class="toc-num">1</span>
+                <span class="toc-text">营销信息系统</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="5市场调查与预测.html" class="toc-item">
+                <span class="toc-num">2</span>
+                <span class="toc-text">市场调查概述</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="5市场调查与预测.html" class="toc-item">
+                <span class="toc-num">3</span>
+                <span class="toc-text">市场信息测量和预测</span>
+                <span class="toc-arrow">→</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>六、市场调查与预测</h2>
+        <div class="toc-list">
+            <a href="6目标市场营销战略.html" class="toc-item">
+                <span class="toc-num">1</span>
+                <span class="toc-text">市场细分策略</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="6目标市场营销战略.html" class="toc-item">
+                <span class="toc-num">2</span>
+                <span class="toc-text">目标市场选择策略</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="6目标市场营销战略.html" class="toc-item">
+                <span class="toc-num">3</span>
+                <span class="toc-text">市场定位策略</span>
+                <span class="toc-arrow">→</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>七、产品策略</h2>
+        <div class="toc-list">
+            <a href="7产品策略.html" class="toc-item">
+                <span class="toc-num">1</span>
+                <span class="toc-text">市场细分策略</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="7产品策略.html" class="toc-item">
+                <span class="toc-num">2</span>
+                <span class="toc-text">目标市场选择策略</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="7产品策略.html" class="toc-item">
+                <span class="toc-num">3</span>
+                <span class="toc-text">市场定位策略</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="7产品策略.html" class="toc-item">
+                <span class="toc-num">4</span>
+                <span class="toc-text">新产品开放策略</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="7产品策略.html" class="toc-item">
+                <span class="toc-num">5</span>
+                <span class="toc-text">产品品牌与包装策略</span>
+                <span class="toc-arrow">→</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>八、定价策略</h2>
+        <div class="toc-list">
+            <a href="8定价策略.html" class="toc-item">
+                <span class="toc-num">1</span>
+                <span class="toc-text">影响企业定价的因素</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="8定价策略.html" class="toc-item">
+                <span class="toc-num">2</span>
+                <span class="toc-text">定价方法</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="8定价策略.html" class="toc-item">
+                <span class="toc-num">3</span>
+                <span class="toc-text">企业的定价策略</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="8定价策略.html" class="toc-item">
+                <span class="toc-num">4</span>
+                <span class="toc-text">价格变动与企业对策</span>
+                <span class="toc-arrow">→</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="toc-section">
+        <h2>九、分销渠道策略</h2>
+        <div class="toc-list">
+            <a href="9分销渠道策略.html" class="toc-item">
+                <span class="toc-num">1</span>
+                <span class="toc-text">供应链和分销渠道</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="9分销渠道策略.html" class="toc-item">
+                <span class="toc-num">2</span>
+                <span class="toc-text">分销渠道的设计</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="9分销渠道策略.html" class="toc-item">
+                <span class="toc-num">3</span>
+                <span class="toc-text">分销渠道管理决策</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="9分销渠道策略.html" class="toc-item">
+                <span class="toc-num">4</span>
+                <span class="toc-text">物流管理</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="9分销渠道策略.html" class="toc-item">
+                <span class="toc-num">5</span>
+                <span class="toc-text">零售</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="9分销渠道策略.html" class="toc-item">
+                <span class="toc-num">6</span>
+                <span class="toc-text">批发</span>
+                <span class="toc-arrow">→</span>
+            </a>
+        </div>
+    </div>
+
+
+    <div class="toc-section">
+        <h2>十、促销策略</h2>
+        <div class="toc-list">
+            <a href="10促销策略.html" class="toc-item">
+                <span class="toc-num">1</span>
+                <span class="toc-text">促销与促销组合策略</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="10促销策略.html" class="toc-item">
+                <span class="toc-num">2</span>
+                <span class="toc-text">整合营销沟通</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="10促销策略.html" class="toc-item">
+                <span class="toc-num">3</span>
+                <span class="toc-text">广告</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="10促销策略.html" class="toc-item">
+                <span class="toc-num">4</span>
+                <span class="toc-text">人员销售</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="10促销策略.html" class="toc-item">
+                <span class="toc-num">5</span>
+                <span class="toc-text">营业推广</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="10促销策略.html" class="toc-item">
+                <span class="toc-num">6</span>
+                <span class="toc-text">公共关系</span>
+                <span class="toc-arrow">→</span>
+            </a>
+            <a href="10促销策略.html" class="toc-item">
+                <span class="toc-num">7</span>
+                <span class="toc-text">数字时代的沟通</span>
+                <span class="toc-arrow">→</span>
+            </a>
+        </div>
+    </div>
+
+</main>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="返回顶部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+</body>
+</html>
